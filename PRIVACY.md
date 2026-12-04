@@ -1,4 +1,4 @@
-# Privacy Policy
+#  Privacy Policy
 
 Syncope does not collect, store, share, or transmit any personal data, usage analytics, or crash reports.
 

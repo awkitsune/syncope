@@ -8,6 +8,10 @@
   Apple Music controls in the macOS menu bar.
 </p>
 
+<p align="center">
+  <img src=".github/screenshot.png" width="760" alt="Syncope in the macOS menu bar">
+</p>
+
 ## What it does
 
 - Shows the current track in the menu bar with a smooth scrolling marquee for long titles (pauses when paused or when the display sleeps)
