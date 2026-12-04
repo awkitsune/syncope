@@ -24,6 +24,8 @@
 		52451F1933DCBA4F69C3939E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		69428C0BCFCF8277184A431E /* StatusBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBarController.swift; sourceTree = "<group>"; };
 		9374BD9EC447858B834E392C /* Syncope.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Syncope.entitlements; sourceTree = "<group>"; };
+		B1C2D3E4F5A6B7C8D9E0F1A2 /* PRIVACY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = PRIVACY.md; sourceTree = "<group>"; };
+		C2D3E4F5A6B7C8D9E0F1A2B3 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		E7EA93CE347F84C0CDC3B312 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		EA05FDAC2868AFB31391F9D0 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
 		FE6015F2D7C4110E7877A28D /* Syncope.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Syncope.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -33,6 +35,8 @@
 		A6B79341C0243FE2EA760F5F = {
 			isa = PBXGroup;
 			children = (
+				C2D3E4F5A6B7C8D9E0F1A2B3 /* README.md */,
+				B1C2D3E4F5A6B7C8D9E0F1A2 /* PRIVACY.md */,
 				AD9F7CEE02EB1BA6FDA4D627 /* Syncope */,
 				AEEE85203CAC387AD6D207CA /* Products */,
 			);
